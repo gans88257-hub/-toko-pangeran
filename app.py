@@ -1,6 +1,6 @@
 from flask import Flask, send_file, request, jsonify
 import os, random, time, json, re
-app = Flask(__name__)
+aplikasi = Flask(__nama__, static_folder='statis')
 ADMIN_PASSWORD = "pangeran123"
 DATA_FILE = "data.json"
 def load_data():
